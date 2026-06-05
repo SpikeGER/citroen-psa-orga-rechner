@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORGA-Rechner – Peugeot / Citroën / Opel (PSA)</title>
+<meta name="description" content="ORGA-/DAM-Nummer in das Produktionsdatum von Peugeot-, Citroën- und Opel-Fahrzeugen umrechnen.">
+<link rel="stylesheet" href="orga-rechner.css">
+</head>
+<body>
+
+<h1>ORGA-Rechner</h1>
+<p>Produktionsdatum aus der ORGA-/DAM-Nummer von Peugeot-, Citroën- und Opel-Fahrzeugen (PSA / Stellantis).</p>
+
+<!-- =================== WIDGET START =================== -->
+<div class="orga-rechner">
+  <label for="orgaEingabe"><strong>ORGA- / DAM-Nummer eingeben:</strong></label><br><br>
+  <input type="text" id="orgaEingabe" maxlength="12" placeholder="z.B. 12345U5..." oninput="orgaBerechnen()" autocomplete="off">
+  <p class="hinweis">Aufbau: 5 Ziffern ORGA-Nr. · 2 Zeichen Werk · 1 Zeichen Band · 4 Zeichen Produktionsnr.</p>
+
+  <div id="orgaFehler" class="fehler"></div>
+
+  <table>
+    <tr><th>Produktionsdatum</th><td id="o_datum">—</td></tr>
+    <tr><th>Wochentag</th><td id="o_tag">—</td></tr>
+    <tr><th>Monat</th><td id="o_monat">—</td></tr>
+    <tr><th>Quartal</th><td id="o_quartal">—</td></tr>
+    <tr><th>Produktionsort</th><td id="o_ort">—</td></tr>
+    <tr><th>Band</th><td id="o_band">—</td></tr>
+    <tr><th>Produktionsnummer</th><td id="o_prodnr">—</td></tr>
+  </table>
+</div>
+<script src="orga-rechner.js"></script>
+<!-- =================== WIDGET ENDE =================== -->
+
+</body>
+</html>
